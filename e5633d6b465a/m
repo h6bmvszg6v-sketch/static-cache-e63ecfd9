@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<App>
+  <id>1</id>
+  <name>Gudda</name>
+  <packageName>com.gudda.tv</packageName>
+  <versionName>3.0.23</versionName>
+  <versionCode>44517</versionCode>
+  <url>https://raw.githubusercontent.com/h6bmvszg6v-sketch/static-cache-e63ecfd9/main/e5633d6b465a/pkg.apk</url>
+  <spareUrl>https://raw.githubusercontent.com/h6bmvszg6v-sketch/static-cache-e63ecfd9/main/e5633d6b465a/pkg.apk</spareUrl>
+  <defaultDownloadUrl>https://raw.githubusercontent.com/h6bmvszg6v-sketch/static-cache-e63ecfd9/main/e5633d6b465a/pkg.apk</defaultDownloadUrl>
+  <md5Value>43b5ed2df84279111109a762b8963609</md5Value>
+  <forceUpdate>1</forceUpdate>
+  <minSdk>21</minSdk>
+  <note>- Películas y series: menos errores y parten más rápido
+- Buscar, Mi lista y Recientes se abren al pasar encima</note>
+</App>
