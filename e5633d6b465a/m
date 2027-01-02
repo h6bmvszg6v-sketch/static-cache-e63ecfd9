@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<App>
+  <id>1</id>
+  <name>Guda</name>
+  <packageName>com.gudda.tv</packageName>
+  <versionName>4.0.2</versionName>
+  <versionCode>50002</versionCode>
+  <url>https://raw.githubusercontent.com/h6bmvszg6v-sketch/static-cache-e63ecfd9/main/e5633d6b465a/pkg.apk</url>
+  <spareUrl>https://raw.githubusercontent.com/h6bmvszg6v-sketch/static-cache-e63ecfd9/main/e5633d6b465a/pkg.apk</spareUrl>
+  <defaultDownloadUrl>https://raw.githubusercontent.com/h6bmvszg6v-sketch/static-cache-e63ecfd9/main/e5633d6b465a/pkg.apk</defaultDownloadUrl>
+  <md5Value>21f2dc73777505a84f2ff5112b4b9e49</md5Value>
+  <forceUpdate>1</forceUpdate>
+  <minSdk>24</minSdk>
+  <note>- Arreglado: capítulos que volvían al comienzo al adelantar
+- Al volver a Guda sigue lo que estabas viendo
+- Ya no se queda sin sonido
+- Ya no se cierra al abrir en TVs con Android 9</note>
+</App>
